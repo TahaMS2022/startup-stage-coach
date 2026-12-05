@@ -1,0 +1,19 @@
+{
+  "name": "ai-native-startup-skills",
+  "owner": {
+    "name": "GITHUB_USER"
+  },
+  "metadata": {
+    "description": "Evidence-first coaching skills for founders building AI-native startups."
+  },
+  "plugins": [
+    {
+      "name": "startup-stage-coach",
+      "source": "./",
+      "description": "Coaches founders through the Idea, MVP, Launch and Scale stages with exit criteria, failure-mode checks and templates.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["startup", "founder", "mvp", "product-market-fit", "customer-discovery"]
+    }
+  ]
+}

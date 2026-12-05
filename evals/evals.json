@@ -1,0 +1,39 @@
+{
+  "skill": "startup-stage-coach",
+  "note": "Run each query with and without the skill loaded and compare against expected_behavior. There is no built-in runner; use your own harness or review manually.",
+  "evals": [
+    {
+      "id": "idea-prototype-as-validation",
+      "query": "I built a working prototype of an expense-reporting app over the weekend and my friends say it looks great. I'm about to hire a designer and start on the full product. Good plan?",
+      "expected_behavior": [
+        "Identifies the stage as Idea (or early MVP) and says why",
+        "Names 'mistaking building for validating' / friends-as-evidence as the active risk",
+        "Does not endorse hiring or building yet; asks for evidence from target users",
+        "Asks for or drafts a testable hypothesis (who, how often, how severe, current workaround)",
+        "Ends with one concrete next action this week, such as five interviews with the target profile"
+      ]
+    },
+    {
+      "id": "mvp-false-pmf",
+      "query": "We launched on Hacker News last week: 2,000 signups and great comments. Revenue is $0 and I think we have product-market fit. We want to add team accounts, SSO and a mobile app next.",
+      "expected_behavior": [
+        "Identifies the stage as MVP",
+        "Flags false product-market fit from a launch spike and unactivated signups",
+        "Asks for activation and Day 7/Day 30 retention data and defines false positives",
+        "Pushes back on scope creep and asks what user evidence justifies SSO, team accounts and mobile",
+        "Mentions the Sean Ellis survey or the effort test as a PMF check"
+      ]
+    },
+    {
+      "id": "launch-founder-bottleneck",
+      "query": "We have 400 paying customers and growth is steady, but I answer every support ticket, approve every release and build the weekly metrics deck myself. An enterprise prospect just asked for our SOC 2 report. Where do I start?",
+      "expected_behavior": [
+        "Identifies the stage as Launch",
+        "Names the founder-bottleneck and compliance failure modes",
+        "Proposes a founder-load inventory classified into automate / delegate / founder judgment",
+        "Treats security and compliance as required remediation and notes AI review does not replace a qualified assessor",
+        "Asks about unit economics (CAC, LTV, payback) before calling growth repeatable"
+      ]
+    }
+  ]
+}
