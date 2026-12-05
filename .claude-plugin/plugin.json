@@ -3,5 +3,17 @@
   "version": "1.0.0",
   "description": "Evidence-first coaching for AI-native startup founders across the Idea, MVP, Launch and Scale stages.",
   "license": "MIT",
-  "keywords": ["startup", "founder", "mvp", "product-market-fit", "customer-discovery"]
+  "keywords": [
+    "startup",
+    "founder",
+    "mvp",
+    "product-market-fit",
+    "customer-discovery"
+  ],
+  "author": {
+    "name": "TahaMS2022",
+    "url": "https://github.com/TahaMS2022"
+  },
+  "homepage": "https://github.com/TahaMS2022/startup-stage-coach",
+  "repository": "https://github.com/TahaMS2022/startup-stage-coach"
 }

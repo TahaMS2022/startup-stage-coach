@@ -28,7 +28,7 @@ Included workflows and templates: hypothesis sharpening, devil's-advocate analys
 ### Claude Code (plugin marketplace)
 
 ```
-/plugin marketplace add GITHUB_USER/startup-stage-coach
+/plugin marketplace add TahaMS2022/startup-stage-coach
 /plugin install startup-stage-coach@ai-native-startup-skills
 ```
 
@@ -37,7 +37,7 @@ Included workflows and templates: hypothesis sharpening, devil's-advocate analys
 Copy the skill folder into your personal or project skills directory:
 
 ```bash
-git clone https://github.com/GITHUB_USER/startup-stage-coach.git
+git clone https://github.com/TahaMS2022/startup-stage-coach.git
 cp -r startup-stage-coach/skills/startup-stage-coach ~/.claude/skills/        # personal
 # or: cp -r startup-stage-coach/skills/startup-stage-coach .claude/skills/    # this project only
 ```
